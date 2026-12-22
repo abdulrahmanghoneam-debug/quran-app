@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "audioBaseUrl": "https://cdn.jsdelivr.net/gh/abdulrahmanghoneam-debug/quran-app@main/public/audio",
+  "regularAudioBaseUrl": "https://cdn.jsdelivr.net/gh/abdulrahmanghoneam-debug/quran-app@main/public/audio-regular",
+  "timingsBaseUrl": "https://cdn.jsdelivr.net/gh/abdulrahmanghoneam-debug/quran-app@main/public/timings",
+  "regular": [
+    {
+      "id": 18,
+      "name": "الكهف",
+      "englishName": "Al-Kahf",
+      "fileName": "regular/018_alkahf.mp3",
+      "versesCount": 110,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 19,
+      "name": "مريم",
+      "englishName": "Maryam",
+      "fileName": "regular/019_maryam.mp3",
+      "versesCount": 98,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 20,
+      "name": "طه",
+      "englishName": "Taha",
+      "fileName": "regular/020_taha.mp3",
+      "versesCount": 135,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 21,
+      "name": "الأنبياء",
+      "englishName": "Al-Anbiya",
+      "fileName": "regular/021_alanbiya.mp3",
+      "versesCount": 112,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 22,
+      "name": "الحج",
+      "englishName": "Al-Hajj",
+      "fileName": "regular/022_alhajj.mp3",
+      "versesCount": 78,
+      "revelationType": "Medinan"
+    },
+    {
+      "id": 23,
+      "name": "المؤمنون",
+      "englishName": "Al-Mu'minun",
+      "fileName": "regular/023_almuminun.mp3",
+      "versesCount": 118,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 24,
+      "name": "النور",
+      "englishName": "An-Nur",
+      "fileName": "regular/024_annur.mp3",
+      "versesCount": 64,
+      "revelationType": "Medinan"
+    },
+    {
+      "id": 25,
+      "name": "الفرقان",
+      "englishName": "Al-Furqan",
+      "fileName": "regular/025_alfurqan.mp3",
+      "versesCount": 77,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 26,
+      "name": "الشعراء",
+      "englishName": "Ash-Shu'ara",
+      "fileName": "regular/026_ashshuara.mp3",
+      "versesCount": 227,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 27,
+      "name": "النمل",
+      "englishName": "An-Naml",
+      "fileName": "regular/027_annaml.mp3",
+      "versesCount": 93,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 37,
+      "name": "الصافات",
+      "englishName": "As-Saffat",
+      "fileName": "regular/037_assaffat.mp3",
+      "versesCount": 182,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 38,
+      "name": "ص",
+      "englishName": "Sad",
+      "fileName": "regular/038_sad.mp3",
+      "versesCount": 88,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 45,
+      "name": "الجاثية",
+      "englishName": "Al-Jathiyah",
+      "fileName": "regular/045_aljathiyah.mp3",
+      "versesCount": 37,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 47,
+      "name": "محمد",
+      "englishName": "Muhammad",
+      "fileName": "regular/047_muhammad.mp3",
+      "versesCount": 38,
+      "revelationType": "Medinan"
+    },
+    {
+      "id": 49,
+      "name": "الحجرات",
+      "englishName": "Al-Hujurat",
+      "fileName": "regular/049_alhujurat.mp3",
+      "versesCount": 18,
+      "revelationType": "Medinan"
+    },
+    {
+      "id": 50,
+      "name": "ق",
+      "englishName": "Qaf",
+      "fileName": "regular/050_qaf.mp3",
+      "versesCount": 45,
+      "revelationType": "Meccan"
+    },
+    {
+      "id": 56,
+      "name": "الواقعة",
+      "englishName": "Al-Waqi'ah",
+      "fileName": "regular/056_alwaqiah.mp3",
+      "versesCount": 96,
+      "revelationType": "Meccan"
+    }
+  ]
+}
